@@ -1,0 +1,33 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Buy groceries",
+      "description": "Milk, Bread, Eggs, and Fruits",
+      "dueDate": "2024-06-15T18:00:00.000Z",
+      "completed": true,
+      "_notified": true
+    },
+    {
+      "id": 2,
+      "title": "Read a book",
+      "description": "Finish reading 'Clean Code'",
+      "dueDate": "2024-06-10T20:00:00.000Z",
+      "completed": true
+    },
+    {
+      "title": "gym",
+      "description": "go to gym",
+      "dueDate": "2025-12-03T17:10:00.000Z",
+      "completed": false,
+      "id": 4
+    },
+    {
+      "title": "take my medicine",
+      "description": "for my headache",
+      "dueDate": "2025-12-10T06:03:00.000Z",
+      "completed": false,
+      "id": 5
+    }
+  ]
+}

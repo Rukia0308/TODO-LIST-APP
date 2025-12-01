@@ -1,0 +1,26 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "A full-stack To-Do List Application with frontend and mock backend API.",
+  "main": "index.js",
+  "scripts": {
+    "serve": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [
+    "todo",
+    "list",
+    "json-server",
+    "vanilla-js",
+    "frontend",
+    "backend"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
