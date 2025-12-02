@@ -1,7 +1,6 @@
+
 "use strict";
-
-const API_BASE_URL = "http://localhost:3000";
-
+const API_BASE_URL = "http://localhost:5000";
 
 const todoForm = document.getElementById("todo-form");
 const formTitle = document.getElementById("form-title");
@@ -51,7 +50,6 @@ function parseDueDateTime(dateStr, timeStr) {
   if (isNaN(localDate.getTime())) return null;
   return localDate.toISOString();
 }
-//time
 
 function formatLocalDateTime(isoString) {
   if (!isoString) return "";
@@ -460,13 +458,17 @@ function startDueDateCheck() {
         todo._notified = true; // Mark as notified in local state to prevent repeated alerts
       }
     });
-  }, 5000); // Check every 5 seconds
+  }, 30000); // Check every 30 seconds
 }
 
 function showNotification(message) {
-  alert(message);
+  notificationToast.textContent = message;
+  notificationToast.classList.remove("hidden");
+  setTimeout(() => {
+    notificationToast.classList.add("hidden");
+    notificationToast.textContent = "";
+  }, 5000);
 }
-
 
 // Initialization
 

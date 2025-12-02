@@ -4,7 +4,8 @@
   "description": "A full-stack To-Do List Application with frontend and mock backend API.",
   "main": "index.js",
   "scripts": {
-    "serve": "json-server --watch db.json --port 3000"
+    "start": "node server.js",
+    "serve": "json-server --watch db.json --port 5000"
   },
   "keywords": [
     "todo",
@@ -20,6 +21,7 @@
     "json-server": "^0.17.4"
   },
   "dependencies": {
+    "body-parser": "^2.2.1",
     "cors": "^2.8.5",
     "express": "^5.1.0"
   }
